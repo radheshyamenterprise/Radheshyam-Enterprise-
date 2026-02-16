@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Baby's Premium Cake Shop</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background: linear-gradient(to right, #ffe6f0, #fff0f5);
+text-align:center;
+}
+
+header{
+background:#ff66a3;
+color:white;
+padding:20px;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:20px;
+}
+
+.card{
+background:white;
+width:280px;
+margin:15px;
+padding:15px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,0.2);
+text-align:left;
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+}
+
+.price{
+color:#e6005c;
+font-size:20px;
+font-weight:bold;
+}
+
+button{
+background:gold;
+border:none;
+padding:10px;
+width:100%;
+border-radius:8px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#ffcc00;
+}
+
+footer{
+background:#333;
+color:white;
+padding:10px;
+margin-top:20px;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+<h1>🎂 Baby's Premium Cake Shop 🎂</h1>
+<p>Fresh • Homemade • Custom Cakes</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="Chocolate Cake">
+<h3>Chocolate Truffle Cake</h3>
+<p>Rich chocolate layered cake with creamy truffle topping.</p>
+<p class="price">₹450</p>
+<a href="https://wa.me/91XXXXXXXXXX">
+<button>Order Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="Vanilla Cake">
+<h3>Vanilla Cream Cake</h3>
+<p>Soft vanilla sponge with smooth whipped cream frosting.</p>
+<p class="price">₹380</p>
+<a href="https://wa.me/91XXXXXXXXXX">
+<button>Order Now</button>
+</a>
+</div>
+
+<div class="card">
+<img src="https://via.placeholder.com/300x200" alt="Photo Cake">
+<h3>Custom Photo Cake</h3>
+<p>Personalized cake with your favorite photo printed on top.</p>
+<p class="price">₹850</p>
+<a href="https://wa.me/91XXXXXXXXXX">
+<button>Order Now</button>
+</a>
+</div>
+
+</div>
+
+<footer>
+📍 Kakdwip, South 24 Pgs <br>
+📞 Call: 9XXXXXXXXX
+</footer>
+
+</body>
+</html>
